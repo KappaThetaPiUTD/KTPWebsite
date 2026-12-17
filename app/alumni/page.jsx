@@ -64,6 +64,11 @@ const alumniMembers = [
     linkedin: "http://www.linkedin.com/in/ishaandhandapani",
   },
   {
+    name: "Itbaan Alam",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683119/image_11_uatklb.png",
+    linkedin: "http://linkedin.com/in/itbaanalam",
+  },
+  {
     name: "Joel Philipose",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
     linkedin: "",

@@ -27,19 +27,9 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/praneelsreepada/",
   },
   {
-    name: "Itbaan Alam",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683119/image_11_uatklb.png",
-    linkedin: "http://linkedin.com/in/itbaanalam",
-  },
-  {
     name: "Aadhav Manimurugan",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683127/image_9_cmr6km.png",
     linkedin: "http://linkedin.com/in/aadhav-",
-  },
-  {
-    name: "Mohammed Faadil Khan",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190962/Brother%20Page/Actives/IMG_5452_issyik.jpg",
-    linkedin: "https://www.linkedin.com/in/mohammed-faadil-khan-6a196b287/",
   },
   {
     name: "Ayush Velhal",
@@ -130,7 +120,7 @@ const activeMembers = [
   },
   {
     name: "Viraaj Singh",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534054/Brother%20Page/Fall%202026/Viraaj_Singh.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190894/Brother%20Page/Actives/IMG_5549_yaalv0.jpg",
     linkedin: "https://www.linkedin.com/in/viraaj-singh-business/",
   },
   {
@@ -280,11 +270,9 @@ const gammaClassMembers = [
   "Aman Balam",
   "Ayushi Deshmukh",
   "Ishaan Dhandapani",
-  "Itbaan Alam",
   "Kavinram Senthil",
   "Meghana Pula",
   "Mekha Mathew",
-  "Mohammed Faadil Khan",
   "Venkat Sagi",
   "Vignesh Selvam",
 ].sort((a, b) => a.localeCompare(b));
