@@ -37,11 +37,6 @@ const activeMembers = [
     linkedin: "http://linkedin.com/in/aadhav-",
   },
   {
-    name: "Shreyas Ankolekar",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683141/image_7_jjoa5d.png",
-    linkedin: "https://www.linkedin.com/in/shreyas-ankolekar-b55851325/",
-  },
-  {
     name: "Mohammed Faadil Khan",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190962/Brother%20Page/Actives/IMG_5452_issyik.jpg",
     linkedin: "https://www.linkedin.com/in/mohammed-faadil-khan-6a196b287/",
@@ -138,11 +133,6 @@ const activeMembers = [
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190894/Brother%20Page/Actives/IMG_5549_yaalv0.jpg",
     linkedin: "https://www.linkedin.com/in/viraaj-singh-business/",
   },
-  {
-    name: "Noel Emmanuel",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683083/NoelHeadshot_nbv6gg.png",
-    linkedin: "https://www.linkedin.com/in/noel-emmanuel20",
-  },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 const alphaClassMembers = [
@@ -185,8 +175,6 @@ const gammaClassMembers = [
   "Meghana Pula",
   "Mekha Mathew",
   "Mohammed Faadil Khan",
-  "Noel Emmanuel",
-  "Shreyas Ankolekar",
   "Venkat Sagi",
   "Vignesh Selvam",
 ].sort((a, b) => a.localeCompare(b));
@@ -198,7 +186,6 @@ const deltaClassMembers = [
   "Ariha Kothari",
   "Ayaan Khan",
   "Ayush Velhal",
-  "Joel Philipose",
   "Krish Patel",
   "Praneel Sreepada",
   "Rahil Islam",
