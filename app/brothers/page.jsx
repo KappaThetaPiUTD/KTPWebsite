@@ -134,6 +134,11 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/viraaj-singh-business/",
   },
   {
+    name: "Abhinav Binu",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797533562/Brother%20Page/Fall%202026/Abhinav_Binu.jpg",
+    linkedin: "",
+  },
+  {
     name: "Amulya Penki",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
     linkedin: "",
@@ -205,7 +210,7 @@ const activeMembers = [
   },
   {
     name: "Ritwik Mukkamala",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797533562/Brother%20Page/Fall%202026/Ritwik_Mukkamala.jpg",
     linkedin: "",
   },
   {
@@ -337,6 +342,7 @@ const zetaClassMembers = [
 ].sort((a, b) => a.localeCompare(b));
 
 const etaClassMembers = [
+  "Abhinav Binu",
   "Amulya Penki",
   "Anagha Thota",
   "Andrew John",
