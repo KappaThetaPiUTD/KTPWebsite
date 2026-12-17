@@ -11,10 +11,10 @@ const WhoWeIs = () => {
       {/* Left Side: Image */}
       <div className="flex-shrink-0 w-[90%] md:w-1/2 max-w-lg bg-white rounded-lg overflow-hidden border-[5px] border-white md:mr-6">
         <Image
-          src="https://res.cloudinary.com/dha44tosd/image/upload/v1783200474/Assets%20for%20website/who_we_are_spring26.jpg"
-          alt="KTP Members"
-          width={1600}
-          height={900}
+          src="/pictures/ktp-full-chapter.jpg"
+          alt="KTP Mu Chapter full chapter photo"
+          width={3240}
+          height={2160}
           className="rounded-lg object-cover"
         />
       </div>
