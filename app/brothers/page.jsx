@@ -133,6 +133,111 @@ const activeMembers = [
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190894/Brother%20Page/Actives/IMG_5549_yaalv0.jpg",
     linkedin: "https://www.linkedin.com/in/viraaj-singh-business/",
   },
+  {
+    name: "Amulya Penki",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Anagha Thota",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Andrew John",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Audrina Nesian",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Avinash Rao",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Bhargav Harihar",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Dheeran Suresh",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Harshith Babu Vinod Babu",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "J. Vedanth Ramakrishnan",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Krish Kamal",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Mithilesh Choppari",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Pranav Krothapalli",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Punit Lakhotiya",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Rishith Bobburu",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Ritwik Mukkamala",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Sahar Naematullah",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Satwika Vasepalli",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Sreehitha Ponnapati",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Tharoon Eswar",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Varish Nuthi",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
+    name: "Yuga Madalagi",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 const alphaClassMembers = [
@@ -231,6 +336,30 @@ const zetaClassMembers = [
   "Sreyas Chakka",
 ].sort((a, b) => a.localeCompare(b));
 
+const etaClassMembers = [
+  "Amulya Penki",
+  "Anagha Thota",
+  "Andrew John",
+  "Audrina Nesian",
+  "Avinash Rao",
+  "Bhargav Harihar",
+  "Dheeran Suresh",
+  "Harshith Babu Vinod Babu",
+  "J. Vedanth Ramakrishnan",
+  "Krish Kamal",
+  "Mithilesh Choppari",
+  "Pranav Krothapalli",
+  "Punit Lakhotiya",
+  "Rishith Bobburu",
+  "Ritwik Mukkamala",
+  "Sahar Naematullah",
+  "Satwika Vasepalli",
+  "Sreehitha Ponnapati",
+  "Tharoon Eswar",
+  "Varish Nuthi",
+  "Yuga Madalagi",
+].sort((a, b) => a.localeCompare(b));
+
 const Brother = () => {
   return (
     <div className="w-full h-full bg-white pt-24 text-black">
@@ -319,8 +448,19 @@ const Brother = () => {
       <div className="text-primary text-header1 font-bold font-poppins flex justify-center items-center mt-14">
         Zeta Class
       </div>
-      <div className="columns-2 sm:columns-3 gap-8 max-w-2xl mx-auto mt-4 mb-20 px-4">
+      <div className="columns-2 sm:columns-3 gap-8 max-w-2xl mx-auto mt-4 px-4">
         {zetaClassMembers.map((member, idx) => (
+          <div key={idx} className="m-2 text-center break-inside-avoid">
+            {member}
+          </div>
+        ))}
+      </div>
+
+      <div className="text-primary text-header1 font-bold font-poppins flex justify-center items-center mt-14">
+        Eta Class
+      </div>
+      <div className="columns-2 sm:columns-3 gap-8 max-w-2xl mx-auto mt-4 mb-20 px-4">
+        {etaClassMembers.map((member, idx) => (
           <div key={idx} className="m-2 text-center break-inside-avoid">
             {member}
           </div>
