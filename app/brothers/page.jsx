@@ -80,7 +80,7 @@ const activeMembers = [
   },
   {
     name: "Jonathan Ebenezer",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207296/Brother%20Page/Actives/jonathan_ebenezer.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534048/Brother%20Page/Fall%202026/Jonathan_Ebenezer.jpg",
     linkedin: "",
   },
   {
@@ -95,7 +95,7 @@ const activeMembers = [
   },
   {
     name: "Lalith Keertipati",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771276882/Brother%20Page/Actives/IMG_5712_fjmsow.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534050/Brother%20Page/Fall%202026/Lalith_Keertipati.jpg",
     linkedin: "https://www.linkedin.com/in/lalith-raju-keertipati/",
   },
   {
@@ -130,72 +130,77 @@ const activeMembers = [
   },
   {
     name: "Viraaj Singh",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190894/Brother%20Page/Actives/IMG_5549_yaalv0.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534054/Brother%20Page/Fall%202026/Viraaj_Singh.jpg",
     linkedin: "https://www.linkedin.com/in/viraaj-singh-business/",
   },
   {
+    name: "Abhinav Binu",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797533562/Brother%20Page/Fall%202026/Abhinav_Binu.jpg",
+    linkedin: "",
+  },
+  {
     name: "Amulya Penki",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534043/Brother%20Page/Fall%202026/Amulya_Penki.jpg",
     linkedin: "",
   },
   {
     name: "Anagha Thota",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534044/Brother%20Page/Fall%202026/Anagha_Thota.jpg",
     linkedin: "",
   },
   {
     name: "Andrew John",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534044/Brother%20Page/Fall%202026/Andrew_John.jpg",
     linkedin: "",
   },
   {
     name: "Audrina Nesian",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534045/Brother%20Page/Fall%202026/Audrina_Nesian.jpg",
     linkedin: "",
   },
   {
     name: "Avinash Rao",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534045/Brother%20Page/Fall%202026/Avinash_Rao.jpg",
     linkedin: "",
   },
   {
     name: "Bhargav Harihar",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534046/Brother%20Page/Fall%202026/Bhargav_Harihar.jpg",
     linkedin: "",
   },
   {
     name: "Dheeran Suresh",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534047/Brother%20Page/Fall%202026/Dheeran_Suresh.jpg",
     linkedin: "",
   },
   {
     name: "Harshith Babu Vinod Babu",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534047/Brother%20Page/Fall%202026/Harshith_Babu_Vinod_Babu.jpg",
     linkedin: "",
   },
   {
     name: "J. Vedanth Ramakrishnan",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534048/Brother%20Page/Fall%202026/J._Vedanth_Ramakrishnan.jpg",
     linkedin: "",
   },
   {
     name: "Krish Kamal",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534049/Brother%20Page/Fall%202026/Krish_Kamal.jpg",
     linkedin: "",
   },
   {
     name: "Mithilesh Choppari",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534050/Brother%20Page/Fall%202026/Mithilesh_Choppari.jpg",
     linkedin: "",
   },
   {
     name: "Pranav Krothapalli",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534050/Brother%20Page/Fall%202026/Pranav_Krothapalli.jpg",
     linkedin: "",
   },
   {
     name: "Punit Lakhotiya",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534051/Brother%20Page/Fall%202026/Punit_Lakhotiya.jpg",
     linkedin: "",
   },
   {
@@ -205,37 +210,37 @@ const activeMembers = [
   },
   {
     name: "Ritwik Mukkamala",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797533562/Brother%20Page/Fall%202026/Ritwik_Mukkamala.jpg",
     linkedin: "",
   },
   {
     name: "Sahar Naematullah",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534051/Brother%20Page/Fall%202026/Sahar_Naematullah.jpg",
     linkedin: "",
   },
   {
     name: "Satwika Vasepalli",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534052/Brother%20Page/Fall%202026/Satwika_Vasepalli.jpg",
     linkedin: "",
   },
   {
     name: "Sreehitha Ponnapati",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534052/Brother%20Page/Fall%202026/Sreehitha_Ponnapati.jpg",
     linkedin: "",
   },
   {
     name: "Tharoon Eswar",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534053/Brother%20Page/Fall%202026/Tharoon_Eswar.jpg",
     linkedin: "",
   },
   {
     name: "Varish Nuthi",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534053/Brother%20Page/Fall%202026/Varish_Nuthi.jpg",
     linkedin: "",
   },
   {
     name: "Yuga Madalagi",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534054/Brother%20Page/Fall%202026/Yuga_Madalagi.jpg",
     linkedin: "",
   },
 ].sort((a, b) => a.name.localeCompare(b.name));
@@ -337,6 +342,7 @@ const zetaClassMembers = [
 ].sort((a, b) => a.localeCompare(b));
 
 const etaClassMembers = [
+  "Abhinav Binu",
   "Amulya Penki",
   "Anagha Thota",
   "Andrew John",
