@@ -64,6 +64,11 @@ const alumniMembers = [
     linkedin: "http://www.linkedin.com/in/ishaandhandapani",
   },
   {
+    name: "Joel Philipose",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
     name: "Kairavi Pandya",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683117/image_15_pgpji4.png",
     linkedin: "https://www.linkedin.com/in/kairavi-pandya",
@@ -109,6 +114,11 @@ const alumniMembers = [
     linkedin: "https://www.linkedin.com/nivedh-koya",
   },
   {
+    name: "Noel Emmanuel",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683083/NoelHeadshot_nbv6gg.png",
+    linkedin: "https://www.linkedin.com/in/noel-emmanuel20",
+  },
+  {
     name: "Rushil Patel",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207853/Brother%20Page/Actives/rushil_patel.jpg",
     linkedin: "",
@@ -127,6 +137,11 @@ const alumniMembers = [
     name: "Shraddha Gangaram",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190834/Brother%20Page/Actives/IMG_5632_t8zmop.jpg",
     linkedin: "",
+  },
+  {
+    name: "Shreyas Ankolekar",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683141/image_7_jjoa5d.png",
+    linkedin: "https://www.linkedin.com/in/shreyas-ankolekar-b55851325/",
   },
   {
     name: "Sumi Suseendrababu",
