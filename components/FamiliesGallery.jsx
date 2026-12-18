@@ -22,8 +22,14 @@ function FamilyCard({ family, onOpen }) {
         />
       </button>
       <div className="mt-3 text-lg font-medium">{family.name}</div>
+      {family.head && (
+        <p className="mt-1 text-sm text-gray-700 px-2">
+          <span className="font-medium">Family Head:</span> {family.head}
+        </p>
+      )}
       {family.members?.length > 0 && (
         <p className="mt-1 text-sm text-gray-500 px-2 leading-relaxed">
+          <span className="font-medium text-gray-700">Members:</span>{" "}
           {family.members.join(", ")}
         </p>
       )}
@@ -66,14 +72,14 @@ export default function FamiliesGallery({ families }) {
 
       {selectedFamily && (
         <div
-          className="fixed inset-0 z-[60] bg-black/80 flex items-center justify-center p-4"
+          className="fixed inset-0 z-[60] bg-black/85 overflow-y-auto p-4 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-label={`${selectedFamily.name} photo`}
           onClick={() => setSelectedFamily(null)}
         >
           <div
-            className="relative w-full max-w-5xl"
+            className="relative mx-auto my-4 sm:my-8 w-full max-w-5xl"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-4 mb-3 text-white">
@@ -87,19 +93,26 @@ export default function FamiliesGallery({ families }) {
                 Close
               </button>
             </div>
-            <div className="relative w-full h-[70vh] bg-black/20 rounded-lg overflow-hidden">
+            <div className="rounded-lg bg-black/20 p-2 sm:p-3">
               <Image
                 src={selectedFamily.src}
                 alt={selectedFamily.name}
-                fill
+                width={1600}
+                height={1200}
                 sizes="100vw"
                 quality={95}
-                className="object-contain"
-                priority
+                className="mx-auto max-h-[80vh] w-auto max-w-full h-auto object-contain"
               />
             </div>
-            {selectedFamily.members?.length > 0 && (
+            {selectedFamily.head && (
               <p className="mt-3 text-sm sm:text-base text-white/90 text-center">
+                <span className="font-medium text-white">Family Head:</span>{" "}
+                {selectedFamily.head}
+              </p>
+            )}
+            {selectedFamily.members?.length > 0 && (
+              <p className="mt-2 text-sm sm:text-base text-white/80 text-center">
+                <span className="font-medium text-white">Members:</span>{" "}
                 {selectedFamily.members.join(", ")}
               </p>
             )}
