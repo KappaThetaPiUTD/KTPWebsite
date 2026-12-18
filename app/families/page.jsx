@@ -10,6 +10,7 @@ const families = [
   {
     name: "Aman's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538417/Brother%20Page/Families/Aman%27s_Family.jpg",
+    head: "Aman",
     members: [
       "Shreyas",
       "Yesh",
@@ -26,11 +27,13 @@ const families = [
   {
     name: "Ashrita's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538418/Brother%20Page/Families/Ashrita%27s_Family.jpg",
+    head: "Ashrita",
     members: ["Madhav", "Aashini", "Mithilesh"],
   },
   {
     name: "Kavin's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538418/Brother%20Page/Families/Kavin%27s_Family.jpg",
+    head: "Kavin",
     members: [
       "Simon",
       "Afeef",
@@ -46,11 +49,13 @@ const families = [
   {
     name: "Lalith's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Lalith%27s_Family.jpg",
+    head: "Lalith",
     members: ["Hemant", "Ritwik"],
   },
   {
     name: "Mekha's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Mekha%27s_Family.jpg",
+    head: "Mekha",
     members: [
       "Abhi A",
       "Joel",
@@ -70,16 +75,19 @@ const families = [
   {
     name: "Praneel's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538420/Brother%20Page/Families/Praneel%27s_Family.jpg",
+    head: "Praneel",
     members: ["Tanna", "Kush", "Varish", "Tharoon"],
   },
   {
     name: "Prateek and Viraaj's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538421/Brother%20Page/Families/Prateek_and_Viraaj%27s_Family.jpg",
+    head: "Prateek and Viraaj",
     members: ["Pranav C", "Sreyas", "Krish K", "Harshith", "Avinash", "Abhinav B"],
   },
   {
     name: "Vignesh's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538421/Brother%20Page/Families/Vignesh%27s_Family.jpg",
+    head: "Vignesh",
     members: ["Jonathan", "Bhargav"],
   },
 ];
