@@ -53,9 +53,14 @@ export default function FamiliesGallery({ families }) {
 
   return (
     <>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8 mb-20 max-w-6xl mx-auto px-4">
+      <div className="flex flex-wrap justify-center gap-8 mt-8 mb-20 max-w-6xl mx-auto px-4">
         {families.map((family) => (
-          <FamilyCard key={family.name} family={family} onOpen={setSelectedFamily} />
+          <div
+            key={family.name}
+            className="w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)]"
+          >
+            <FamilyCard family={family} onOpen={setSelectedFamily} />
+          </div>
         ))}
       </div>
 
