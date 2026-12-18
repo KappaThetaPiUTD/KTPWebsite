@@ -1,4 +1,4 @@
-import FamilyCard from "../../components/FamilyCard";
+import FamiliesGallery from "../../components/FamiliesGallery";
 
 export const metadata = {
   title: "Kappa Theta Pi UTD - Families",
@@ -10,34 +10,77 @@ const families = [
   {
     name: "Aman's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538417/Brother%20Page/Families/Aman%27s_Family.jpg",
+    members: [
+      "Shreyas",
+      "Yesh",
+      "Ethan",
+      "Om",
+      "Pranay",
+      "Anya",
+      "Aarav",
+      "Sreehitha",
+      "Vedanth",
+      "Rishith",
+    ],
   },
   {
     name: "Ashrita's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538418/Brother%20Page/Families/Ashrita%27s_Family.jpg",
+    members: ["Madhav", "Aashini", "Mithilesh"],
   },
   {
     name: "Kavin's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538418/Brother%20Page/Families/Kavin%27s_Family.jpg",
+    members: [
+      "Simon",
+      "Afeef",
+      "Ayush",
+      "Nirmal",
+      "Jiya",
+      "Sam",
+      "Pranav K",
+      "Dheeran",
+      "Punit",
+    ],
   },
   {
     name: "Lalith's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Lalith%27s_Family.jpg",
+    members: ["Hemant", "Ritwik"],
   },
   {
     name: "Mekha's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Mekha%27s_Family.jpg",
+    members: [
+      "Abhi A",
+      "Joel",
+      "Krish P",
+      "Navmi",
+      "Siri",
+      "Bhavaneeth",
+      "Kida",
+      "Satwika",
+      "Audrina",
+      "Anagha",
+      "Andrew",
+      "Sahar",
+      "Amulya",
+    ],
   },
   {
     name: "Praneel's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538420/Brother%20Page/Families/Praneel%27s_Family.jpg",
+    members: ["Tanna", "Kush", "Varish", "Tharoon"],
   },
   {
     name: "Prateek and Viraaj's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538421/Brother%20Page/Families/Prateek_and_Viraaj%27s_Family.jpg",
+    members: ["Pranav C", "Sreyas", "Krish K", "Harshith", "Avinash", "Abhinav B"],
   },
   {
     name: "Vignesh's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538421/Brother%20Page/Families/Vignesh%27s_Family.jpg",
+    members: ["Jonathan", "Bhargav"],
   },
 ];
 
@@ -50,11 +93,7 @@ const Families = () => {
       <p className="mt-4 mb-10 text-center text-gray-600 max-w-2xl mx-auto px-4">
         The families that make our chapter feel like home.
       </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8 mb-20 max-w-6xl mx-auto px-4">
-        {families.map((family) => (
-          <FamilyCard key={family.name} family={family} />
-        ))}
-      </div>
+      <FamiliesGallery families={families} />
     </div>
   );
 };
