@@ -20,14 +20,15 @@ const Navbar = () => {
     { id: 1, text: "HOME", path: "/" },
     { id: 2, text: "ABOUT", path: "/about-us" },
     { id: 3, text: "BROTHERS", path: "/brothers" },
-    { id: 4, text: "ALUMNI", path: "/alumni" },
-    { id: 5, text: "RECRUITMENT", path: "/recruitment" },
-    { id: 6, text: "BLOG", path: "/blog" },
-    { id: 7, text: "GALLERY", path: "/gallery" },
+    { id: 4, text: "FAMILIES", path: "/families" },
+    { id: 5, text: "ALUMNI", path: "/alumni" },
+    { id: 6, text: "RECRUITMENT", path: "/recruitment" },
+    { id: 7, text: "BLOG", path: "/blog" },
+    { id: 8, text: "GALLERY", path: "/gallery" },
     ...(portalConfigured
       ? [{ id: 9, text: "PORTAL", path: "/portal" }]
       : []),
-    { id: 8, text: "CONTACT", path: "/contact-us" },
+    { id: 10, text: "CONTACT", path: "/contact-us" },
   ];
 
   return (
