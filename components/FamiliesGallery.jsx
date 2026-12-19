@@ -47,12 +47,9 @@ export default function FamiliesGallery({ families }) {
       if (event.key === "Escape") setSelectedFamily(null);
     };
 
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
     window.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [selectedFamily]);
