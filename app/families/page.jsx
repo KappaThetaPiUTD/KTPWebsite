@@ -114,7 +114,7 @@ const Families = () => {
         Fall 2026
       </div>
       <p className="mt-4 mb-10 text-center text-gray-600 max-w-2xl mx-auto px-4">
-        Meet the Fall 2026 PMs, VP of Technology, and families.
+        Meet the Fall 26 PMs and families.
       </p>
 
       <div className="max-w-6xl mx-auto px-4 mb-14">
