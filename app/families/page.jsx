@@ -63,7 +63,7 @@ const families = [
   },
   {
     name: "Lalith's Family",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Lalith%27s_Family.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797884161/Brother%20Page/Families/Lalith%27s_Family.jpg",
     head: "Lalith",
     members: ["Hemant", "Ritwik"],
   },
