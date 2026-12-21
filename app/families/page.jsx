@@ -6,6 +6,21 @@ export const metadata = {
     "Meet the families of Kappa Theta Pi Mu Chapter at UT Dallas.",
 };
 
+const pmGroups = [
+  {
+    name: "Fall 26 PMs and VP of Technology",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797876499/Brother%20Page/Families/Fall_26_PMs_and_VP_of_Technology.jpg",
+    members: [
+      "Aman Balam (VP of Technology)",
+      "Madhav Suri",
+      "Kushagra Mathur",
+      "Hemant Pacha",
+      "Afeef Zarraf",
+      "Pranav Cheedalla",
+    ],
+  },
+];
+
 const families = [
   {
     name: "Aman's Family",
@@ -96,12 +111,28 @@ const Families = () => {
   return (
     <div className="w-full min-h-screen bg-white pt-24 text-black">
       <div className="text-primary text-header1 font-bold font-poppins flex text-center justify-center items-center">
-        Families
+        Fall 2026
       </div>
       <p className="mt-4 mb-10 text-center text-gray-600 max-w-2xl mx-auto px-4">
-        The families that make our chapter feel like home.
+        Meet the Fall 2026 PMs, VP of Technology, and families.
       </p>
-      <FamiliesGallery families={families} />
+
+      <div className="max-w-6xl mx-auto px-4 mb-14">
+        <h2 className="text-2xl sm:text-3xl font-semibold text-center mb-8">
+          PMs and VP of Technology
+        </h2>
+        <FamiliesGallery families={pmGroups} />
+      </div>
+
+      <div className="max-w-6xl mx-auto px-4">
+        <h2 className="text-2xl sm:text-3xl font-semibold text-center mb-2">
+          Families
+        </h2>
+        <p className="mb-8 text-center text-gray-600 max-w-2xl mx-auto">
+          The families that make our chapter feel like home.
+        </p>
+        <FamiliesGallery families={families} />
+      </div>
     </div>
   );
 };
