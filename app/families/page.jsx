@@ -63,7 +63,7 @@ const families = [
   },
   {
     name: "Lalith's Family",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538419/Brother%20Page/Families/Lalith%27s_Family.jpg",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797884161/Brother%20Page/Families/Lalith%27s_Family.jpg",
     head: "Lalith",
     members: ["Hemant", "Ritwik"],
   },
@@ -121,7 +121,7 @@ const Families = () => {
         <h2 className="text-2xl sm:text-3xl font-semibold text-center mb-8">
           PMs and VP of Technology
         </h2>
-        <FamiliesGallery families={pmGroups} />
+        <FamiliesGallery families={pmGroups} featured />
       </div>
 
       <div className="max-w-6xl mx-auto px-4">
