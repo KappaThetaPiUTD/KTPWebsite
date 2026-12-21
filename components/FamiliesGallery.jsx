@@ -3,20 +3,24 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 
-function FamilyCard({ family, onOpen }) {
+function FamilyCard({ family, onOpen, featured = false }) {
   return (
     <div className="w-full text-center">
       <button
         type="button"
         onClick={() => onOpen(family)}
-        className="group relative w-full aspect-[4/3] mx-auto bg-gray-200 rounded-lg overflow-hidden transition-shadow duration-300 hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+        className={`group relative w-full mx-auto bg-gray-200 rounded-lg overflow-hidden transition-shadow duration-300 hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${featured ? "aspect-[3/2]" : "aspect-[4/3]"}`}
         aria-label={`Open ${family.name} photo`}
       >
         <Image
           src={family.src}
           alt={family.name}
           fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          sizes={
+            featured
+              ? "(max-width: 640px) 100vw, (max-width: 1024px) 75vw, 1024px"
+              : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          }
           quality={90}
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
@@ -37,7 +41,7 @@ function FamilyCard({ family, onOpen }) {
   );
 }
 
-export default function FamiliesGallery({ families }) {
+export default function FamiliesGallery({ families, featured = false }) {
   const [selectedFamily, setSelectedFamily] = useState(null);
 
   useEffect(() => {
@@ -56,13 +60,21 @@ export default function FamiliesGallery({ families }) {
 
   return (
     <>
-      <div className="flex flex-wrap justify-center gap-8 mt-8 mb-20 max-w-6xl mx-auto px-4">
+      <div className={`flex flex-wrap justify-center gap-8 mt-8 mb-20 max-w-6xl mx-auto${featured ? "" : " px-4"}`}>
         {families.map((family) => (
           <div
             key={family.name}
-            className="w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)]"
+            className={
+              featured
+                ? "w-full max-w-5xl"
+                : "w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)]"
+            }
           >
-            <FamilyCard family={family} onOpen={setSelectedFamily} />
+            <FamilyCard
+              family={family}
+              onOpen={setSelectedFamily}
+              featured={featured}
+            />
           </div>
         ))}
       </div>
