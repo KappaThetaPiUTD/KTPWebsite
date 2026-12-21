@@ -121,7 +121,7 @@ const Families = () => {
         <h2 className="text-2xl sm:text-3xl font-semibold text-center mb-8">
           PMs and VP of Technology
         </h2>
-        <FamiliesGallery families={pmGroups} />
+        <FamiliesGallery families={pmGroups} featured />
       </div>
 
       <div className="max-w-6xl mx-auto px-4">
