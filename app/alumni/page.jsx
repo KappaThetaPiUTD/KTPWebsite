@@ -49,9 +49,14 @@ const alumniMembers = [
     linkedin: "https://www.linkedin.com/in/ayaan-r-khan/",
   },
   {
-    name: "Ethan Varghese",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190963/Brother%20Page/Actives/IMG_5469_sx1vxt.jpg",
-    linkedin: "https://www.linkedin.com/in/pakkuu/",
+    name: "Rahil Islam",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207516/Brother%20Page/Actives/rahil_islam.jpg",
+    linkedin: "",
+  },
+  {
+    name: "Ruthvik Penmatsa",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190823/Brother%20Page/Actives/IMG_5706_pehj8h.jpg",
+    linkedin: "https://www.linkedin.com/in/ruthvikpenmatsa/",
   },
   {
     name: "Hima Nagi Reddy",
