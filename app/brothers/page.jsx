@@ -104,11 +104,6 @@ const activeMembers = [
     linkedin: "",
   },
   {
-    name: "Sam Paudel",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783463312/Brother%20Page/Spring%202026/Sam_Paudel.png",
-    linkedin: "https://www.linkedin.com/in/samyam-paudel-785302353/",
-  },
-  {
     name: "Siri Kishore Dola",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190835/Brother%20Page/Actives/IMG_5646_hiubqi.jpg",
     linkedin: "https://www.linkedin.com/in/siri-kishore-dola/",
@@ -146,11 +141,6 @@ const activeMembers = [
   {
     name: "Audrina Nesian",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534045/Brother%20Page/Fall%202026/Audrina_Nesian.jpg",
-    linkedin: "",
-  },
-  {
-    name: "Avinash Rao",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534045/Brother%20Page/Fall%202026/Avinash_Rao.jpg",
     linkedin: "",
   },
   {
@@ -286,7 +276,6 @@ const deltaClassMembers = [
   "Ayush Velhal",
   "Krish Patel",
   "Praneel Sreepada",
-  "Rahil Islam",
   "Rishi Ramesh",
   "Ruthvik Penmatsa",
   "Sachin Selvakumar",
@@ -324,7 +313,6 @@ const zetaClassMembers = [
   "Madhav Suri",
   "Nirmal Shah",
   "Pranav Cheedalla",
-  "Sam Paudel",
   "Sanika Tripathi",
   "Sreyas Chakka",
 ].sort((a, b) => a.localeCompare(b));
@@ -335,7 +323,6 @@ const etaClassMembers = [
   "Anagha Thota",
   "Andrew John",
   "Audrina Nesian",
-  "Avinash Rao",
   "Bhargav Harihar",
   "Dheeran Suresh",
   "Harshith Babu Vinod Babu",

@@ -55,7 +55,6 @@ const families = [
       "Ayush",
       "Nirmal",
       "Jiya",
-      "Sam",
       "Pranav K",
       "Dheeran",
       "Punit",
@@ -97,7 +96,7 @@ const families = [
     name: "Prateek and Viraaj's Family",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797538421/Brother%20Page/Families/Prateek_and_Viraaj%27s_Family.jpg",
     head: "Prateek and Viraaj",
-    members: ["Pranav C", "Sreyas", "Krish K", "Harshith", "Avinash", "Abhinav B"],
+    members: ["Pranav C", "Sreyas", "Krish K", "Harshith", "Abhinav B"],
   },
   {
     name: "Vignesh's Family",
