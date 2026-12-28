@@ -248,7 +248,6 @@ const betaClassMembers = [
 ].sort((a, b) => a.localeCompare(b));
 
 const gammaClassMembers = [
-  "Aadhav Manimurugan",
   "Aamir Mohammed",
   "Aashay Vishwakarma",
   "Ajay Kumaran",
@@ -258,6 +257,9 @@ const gammaClassMembers = [
   "Itbaan Alam",
   "Kavinram Senthil",
   "Mekha Mathew",
+  "Mohammed Faadil Khan",
+  "Noel Emmanuel",
+  "Shreyas Ankolekar",
   "Venkat Sagi",
   "Vignesh Selvam",
 ].sort((a, b) => a.localeCompare(b));
@@ -268,6 +270,7 @@ const deltaClassMembers = [
   "Ariha Kothari",
   "Ayaan Khan",
   "Ayush Velhal",
+  "Joel Philipose",
   "Krish Patel",
   "Praneel Sreepada",
   "Rahil Islam",
