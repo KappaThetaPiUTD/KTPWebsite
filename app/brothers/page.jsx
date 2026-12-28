@@ -27,11 +27,6 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/praneelsreepada/",
   },
   {
-    name: "Aadhav Manimurugan",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683127/image_9_cmr6km.png",
-    linkedin: "http://linkedin.com/in/aadhav-",
-  },
-  {
     name: "Ayush Velhal",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190875/Brother%20Page/Actives/IMG_5569_ceoasl.jpg", // Add Ayush's image URL
     linkedin: "https://www.linkedin.com/in/ayush-velhal/",
@@ -51,7 +46,7 @@ const activeMembers = [
   {
     name: "Aarav Ashok",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783463311/Brother%20Page/Spring%202026/Aarav_Ashok.png",
-    linkedin: "https://www.linkedin.com/in/aaravashok",
+    linkedin: "https://www.linkedin.com/in/aaravashok/",
   },
   {
     name: "Aashini Chalasani",
@@ -64,19 +59,14 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/afeef-zarraf",
   },
   {
+    name: "Ayushi Deshmukh",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
+    linkedin: "",
+  },
+  {
     name: "Anya Konda",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207410/Brother%20Page/Actives/anya_konda.jpg",
     linkedin: "",
-  },
-  {
-    name: "Jonathan Ebenezer",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534048/Brother%20Page/Fall%202026/Jonathan_Ebenezer.jpg",
-    linkedin: "",
-  },
-  {
-    name: "Kida Khanooni",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207646/Brother%20Page/Actives/kida_khanooni.jpg",
-    linkedin: "https://www.linkedin.com/in/kida-khanooni-b89076288",
   },
   {
     name: "Kushagra Mathur",
@@ -101,7 +91,7 @@ const activeMembers = [
   {
     name: "Prateek Banda",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207292/Brother%20Page/Actives/prateek_banda.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/prateek-banda/",
   },
   {
     name: "Siri Kishore Dola",
@@ -126,22 +116,22 @@ const activeMembers = [
   {
     name: "Amulya Penki",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534043/Brother%20Page/Fall%202026/Amulya_Penki.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/amulya-penki/",
   },
   {
     name: "Anagha Thota",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534044/Brother%20Page/Fall%202026/Anagha_Thota.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/anaghathota/",
   },
   {
     name: "Andrew John",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534044/Brother%20Page/Fall%202026/Andrew_John.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/as-john/",
   },
   {
     name: "Audrina Nesian",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534045/Brother%20Page/Fall%202026/Audrina_Nesian.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/audrina-nesian/",
   },
   {
     name: "Bhargav Harihar",
@@ -151,7 +141,7 @@ const activeMembers = [
   {
     name: "Dheeran Suresh",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534047/Brother%20Page/Fall%202026/Dheeran_Suresh.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/dheeran-suresh/",
   },
   {
     name: "Harshith Babu Vinod Babu",
@@ -171,22 +161,22 @@ const activeMembers = [
   {
     name: "Mithilesh Choppari",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534050/Brother%20Page/Fall%202026/Mithilesh_Choppari.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/mithilesh-choppari/",
   },
   {
     name: "Pranav Krothapalli",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534050/Brother%20Page/Fall%202026/Pranav_Krothapalli.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/pranav-krothapalli/",
   },
   {
     name: "Punit Lakhotiya",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534051/Brother%20Page/Fall%202026/Punit_Lakhotiya.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/punitlakhotiya/",
   },
   {
     name: "Rishith Bobburu",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1715885018/Brother%20Page/Actives/KTP_LOGO_aj24pt.png",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/rishith-b-3564551ba/",
   },
   {
     name: "Ritwik Mukkamala",
@@ -196,17 +186,17 @@ const activeMembers = [
   {
     name: "Sahar Naematullah",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534051/Brother%20Page/Fall%202026/Sahar_Naematullah.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/sahar-naematullah/",
   },
   {
     name: "Satwika Vasepalli",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534052/Brother%20Page/Fall%202026/Satwika_Vasepalli.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/satwika-vasepalli/",
   },
   {
     name: "Sreehitha Ponnapati",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534052/Brother%20Page/Fall%202026/Sreehitha_Ponnapati.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/sreehitha-ponnapati-aab951364/",
   },
   {
     name: "Tharoon Eswar",
@@ -216,12 +206,12 @@ const activeMembers = [
   {
     name: "Varish Nuthi",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534053/Brother%20Page/Fall%202026/Varish_Nuthi.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/varishnuthi/",
   },
   {
     name: "Yuga Madalagi",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534054/Brother%20Page/Fall%202026/Yuga_Madalagi.jpg",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/yuga-madalagi/",
   },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
@@ -260,8 +250,8 @@ const gammaClassMembers = [
   "Aman Balam",
   "Ayushi Deshmukh",
   "Ishaan Dhandapani",
+  "Itbaan Alam",
   "Kavinram Senthil",
-  "Meghana Pula",
   "Mekha Mathew",
   "Venkat Sagi",
   "Vignesh Selvam",
@@ -270,15 +260,14 @@ const gammaClassMembers = [
 const deltaClassMembers = [
   "Aaron Gheevarghese",
   "Abhinav Atluri",
-  "Anvi Siddabhattuni",
   "Ariha Kothari",
   "Ayaan Khan",
   "Ayush Velhal",
   "Krish Patel",
   "Praneel Sreepada",
+  "Rahil Islam",
   "Rishi Ramesh",
   "Ruthvik Penmatsa",
-  "Sachin Selvakumar",
   "Sahaj Dahal",
   "Simon Beyene",
 ].sort((a, b) => a.localeCompare(b));
@@ -287,7 +276,6 @@ const epsilonClassMembers = [
   "Ashrita Dara",
   "Bhavaneeth Parnapalli",
   "Ethan Philipose",
-  "Jashanpreet Singh",
   "Jiya Khurana",
   "Lalith Keertipati",
   "Navmi Srithaj",

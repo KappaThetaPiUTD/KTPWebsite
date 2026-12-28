@@ -54,11 +54,6 @@ const alumniMembers = [
     linkedin: "",
   },
   {
-    name: "Ruthvik Penmatsa",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190823/Brother%20Page/Actives/IMG_5706_pehj8h.jpg",
-    linkedin: "https://www.linkedin.com/in/ruthvikpenmatsa/",
-  },
-  {
     name: "Hima Nagi Reddy",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1740683151/HimaHeadshot_vh7tjm.png",
     linkedin: "https://www.linkedin.com/in/hima-nagi-reddy",

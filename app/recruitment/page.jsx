@@ -43,6 +43,15 @@ const RecruitmentPage = () => {
         We will release more information closer to Spring 2025.
       </div>*/}
 
+      <a
+        href="https://forms.gle/oF3WC9XeNw4LE2qS6"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="bg-primary text-white font-poppins rounded-[8px] px-6 py-3 mb-8 hover:opacity-90 transition-opacity"
+      >
+        Reach Out About Recruitment
+      </a>
+
       {/* Upcoming events (managed via Supabase; hidden when there are none) */}
       <EventsSection />
 
