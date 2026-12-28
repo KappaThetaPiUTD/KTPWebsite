@@ -94,6 +94,11 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/prateek-banda/",
   },
   {
+    name: "Sreyas Chakka",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207409/Brother%20Page/Actives/sreyas_chakka.jpg",
+    linkedin: "https://www.linkedin.com/in/sreyas-chakka-91b2a1349/",
+  },
+  {
     name: "Siri Kishore Dola",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190835/Brother%20Page/Actives/IMG_5646_hiubqi.jpg",
     linkedin: "https://www.linkedin.com/in/siri-kishore-dola/",
