@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import FormPage from './form';
 import FAQ from '../../components/FAQ';
 import EventsSection from '../../components/EventsSection';
 
@@ -46,9 +45,16 @@ const RecruitmentPage = () => {
       {/* Upcoming events (managed via Supabase; hidden when there are none) */}
       <EventsSection />
 
-      {/* Application form */}
-      <section className="w-full max-w-5xl">
-        <FormPage />
+      {/* Spring 2027 application form */}
+      <section className="w-full max-w-5xl flex justify-center mb-10">
+        <a
+          href="https://forms.gle/oF3WC9XeNw4LE2qS6"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-primary text-white font-poppins rounded-[8px] px-6 py-3 hover:opacity-90 transition-opacity"
+        >
+          Spring 2027 Application Form
+        </a>
       </section>
 
       <FAQ />
