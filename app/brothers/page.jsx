@@ -258,7 +258,6 @@ const gammaClassMembers = [
   "Itbaan Alam",
   "Kavinram Senthil",
   "Mekha Mathew",
-  "Venkat Sagi",
   "Vignesh Selvam",
 ].sort((a, b) => a.localeCompare(b));
 
