@@ -99,6 +99,11 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/sreyas-chakka-91b2a1349/",
   },
   {
+    name: "Sanika Tripathi",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207291/Brother%20Page/Actives/sanika_tripathi.jpg",
+    linkedin: "https://www.linkedin.com/in/sanika-tripathi/",
+  },
+  {
     name: "Siri Kishore Dola",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190835/Brother%20Page/Actives/IMG_5646_hiubqi.jpg",
     linkedin: "https://www.linkedin.com/in/siri-kishore-dola/",
