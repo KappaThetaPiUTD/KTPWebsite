@@ -12,6 +12,31 @@ export const metadata = {
 
 const activeMembers = [
   {
+    name: "Bhavaneeth Parnapalli",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190953/Brother%20Page/Actives/IMG_5497_tgo41k.jpg",
+    linkedin: "https://www.linkedin.com/in/bhavaneeth-parnapalli-1315862b6/",
+  },
+  {
+    name: "Hemant Pacha",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1797534139/Brother%20Page/Fall%202026/Hemant_Pacha.jpg",
+    linkedin: "https://www.linkedin.com/in/hemantpacha/",
+  },
+  {
+    name: "Jiya Khurana",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190628/Brother%20Page/Actives/IMG_5681_yio6e3.jpg",
+    linkedin: "https://www.linkedin.com/in/jiyakhurana21/",
+  },
+  {
+    name: "Pranav Cheedalla",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783207582/Brother%20Page/Actives/pranav_cheedalla.jpg",
+    linkedin: "https://www.linkedin.com/in/pranav-cheedalla-3b18a628a",
+  },
+  {
+    name: "Simon Beyene",
+    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190933/Brother%20Page/Actives/IMG_5527_c7shnm.jpg",
+    linkedin: "",
+  },
+  {
     name: "Mekha Mathew",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1783395863/Brother%20Page/Spring%202026/Mekha_Mathew.jpg",
     linkedin: "https://www.linkedin.com/in/mekha-mathew-7402b4275/",
