@@ -281,7 +281,6 @@ const gammaClassMembers = [
   "Itbaan Alam",
   "Kavinram Senthil",
   "Mekha Mathew",
-  "Mohammed Faadil Khan",
   "Noel Emmanuel",
   "Shreyas Ankolekar",
   "Venkat Sagi",
