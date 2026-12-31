@@ -52,7 +52,6 @@ const families = [
     members: [
       "Simon",
       "Afeef",
-      "Ayush",
       "Nirmal",
       "Jiya",
       "Pranav K",

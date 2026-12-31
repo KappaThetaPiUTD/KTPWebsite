@@ -52,12 +52,6 @@ const activeMembers = [
     linkedin: "https://www.linkedin.com/in/praneelsreepada/",
   },
   {
-    name: "Ayush Velhal",
-    src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771190875/Brother%20Page/Actives/IMG_5569_ceoasl.jpg", // Add Ayush's image URL
-    linkedin: "https://www.linkedin.com/in/ayush-velhal/",
-  },
-
-  {
     name: "Aaron Gheevarghese",
     src: "https://res.cloudinary.com/dha44tosd/image/upload/v1771193596/Brother%20Page/Actives/IMG_5572_v5jgz8.jpg", // Add Aaron's image URL
     linkedin: "https://www.linkedin.com/in/aarongheevarghese/",
@@ -299,7 +293,6 @@ const deltaClassMembers = [
   "Abhinav Atluri",
   "Ariha Kothari",
   "Ayaan Khan",
-  "Ayush Velhal",
   "Joel Philipose",
   "Krish Patel",
   "Praneel Sreepada",
